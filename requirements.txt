@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+python-docx
+docx2pdf
+pywin32
+comtypes
+streamlit
